@@ -55,7 +55,6 @@
       <section class="proyectos" id="proyectos">
         <h2 class="titulo-seccion">Proyectos</h2>
 
-
         <div class="contenedor-proyectos">
           <article class="proyecto-card">
             <img
@@ -111,7 +110,64 @@
             </div>
           </article>
         </div>
-      </section>
-    </main>
+      </main>
+    </section>
+    <section class="contacto" id="Contacto">
+      <h2 class="titulo-seccion">¡Hablemos!</h2>
+
+      <div class="contenedor-contacto">
+        <div class="info-contacto">
+          <h3>Encuentrame en:</h3>
+          <p>Estoy disponible para nuevos retos y colaboraciones.</p>
+        
+        <div class="redes-sociales">
+          <a
+            href="https://github.com/DonJuanJurado"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Github</a
+          >
+          <a
+            href="https://www.instagram.com/juanjurado_audiovisuales?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Instagram</a
+          >
+          <a href="mailto:juradofotografiajuan@gmail.com"> Email</a>
+        </div></div>
+
+        <form
+        action="https://formspree.io/f/xjgpjdan"
+        method="POST"
+        class="formulario-contacto"
+      >
+        <label>Tu Nombre:</label>
+        <input type="text" name="nombre" placeholder="Juan Pérez" required />
+
+        <label>Tu Correo:</label>
+        <input
+          type="email"
+          name="email"
+          placeholder="juan@ejemplo.com"
+          required
+        />
+
+        <label>Tu Mensaje:</label>
+        <textarea
+          name="mensaje"
+          placeholder="Escribe tu propuesta aquí..."
+          rows="5"
+          required
+        ></textarea>
+
+        <input type="hidden" name="_next" value="https://donjuanjurado.github.io/portafolio-juanjurado/">
+
+        <button type="submit" class="boton-enviar">Enviar Mensaje</button>
+      </form>
+      
+      </div>
+    </section>
   </body>
 </html>
